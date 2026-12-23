@@ -1,0 +1,4 @@
+started_at,finished_at,status,rows_received,rows_inserted,rows_updated,rows_rejected,error_message
+2026-12-23T17:30:21,2026-12-23T17:30:26,SUCCESS,1521,1521,0,0,
+2026-12-23T17:32:53,2026-12-23T17:32:56,SUCCESS,18,0,0,0,
+2026-12-23T17:33:11,2026-12-23T17:33:15,SUCCESS,1521,0,0,0,

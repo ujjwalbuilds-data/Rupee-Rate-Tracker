@@ -1,0 +1,11 @@
+[
+  {"date": "2026-12-11", "base": "USD", "quote": "INR", "rate": 90.00},
+  {"date": "2026-12-11", "base": "EUR", "quote": "INR", "rate": 98.00},
+  {"date": "2026-12-11", "base": "GBP", "quote": "INR", "rate": 114.00},
+  {"date": "2026-12-18", "base": "USD", "quote": "INR", "rate": 91.50},
+  {"date": "2026-12-18", "base": "EUR", "quote": "INR", "rate": 99.00},
+  {"date": "2026-12-18", "base": "GBP", "quote": "INR", "rate": 113.00},
+  {"date": "2026-12-22", "base": "USD", "quote": "INR", "rate": 92.415},
+  {"date": "2026-12-22", "base": "EUR", "quote": "INR", "rate": 98.01},
+  {"date": "2026-12-22", "base": "GBP", "quote": "INR", "rate": 113.00}
+]
